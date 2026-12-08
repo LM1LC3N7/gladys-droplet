@@ -60,3 +60,5 @@ and `scripts/cover.mjs` come from gladys-sunpower-pvs; `src/volume.js` follows
 the guard of the lifetime counters of gladys-span-panel (`src/guard.js`);
 `test/helpers/clock.js` and the test certificates come from the author's test
 kit. Same author, same license (Apache-2.0).
+
+Droplet and its logo are trademarks of LIXIL. This integration is unofficial and is not affiliated with, endorsed or sponsored by LIXIL.

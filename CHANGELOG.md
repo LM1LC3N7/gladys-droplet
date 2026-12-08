@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Droplet
+
 ## [0.1.1] - 2026-10-29
 
 ### Added

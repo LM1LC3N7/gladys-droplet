@@ -65,6 +65,7 @@
 - Flow and leak alerts keep their last value when the Droplet is unreachable
   (no "unknown" state in Gladys); the badge turns unreachable after a minute
   (review r1, m2, said in the docs).
+- 2026-12-08 — Logo: forbidden; the terms of https://hydrificwater.com (its terms-of-service page points to https://www.americanstandard-us.com/pages/terms-of-use, 'Trademarks and Copyright'): the trademarks and logos displayed are Trademarks of LIXIL and may not be used without the written permission of LIXIL; holder LIXIL read there (the shop footer says '© 2026 AS America Inc., part of LIXIL'); hydrific.com itself is for sale.
 
 ## Later
 

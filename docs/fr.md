@@ -110,3 +110,5 @@ par minute après que /data l'a enregistré. Ses règles :
 
 Pas de découverte sur le réseau (saisissez l'adresse), pas de réglage du
 Droplet, pas d'historique du cloud Hydrific.
+
+Droplet et son logo sont des marques de LIXIL. Cette intégration est non officielle, sans lien avec LIXIL ni approuvée par LIXIL.

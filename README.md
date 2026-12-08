@@ -52,3 +52,5 @@ architecture and the rules.
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic of pydroplet is under
 its MIT license, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Droplet and its logo are trademarks of LIXIL. This integration is unofficial and is not affiliated with, endorsed or sponsored by LIXIL.

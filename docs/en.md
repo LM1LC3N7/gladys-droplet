@@ -105,3 +105,5 @@ after /data holds it. Its rules:
 
 No discovery on the network (type the address), no settings of the Droplet,
 no history from the Hydrific cloud.
+
+Droplet and its logo are trademarks of LIXIL. This integration is unofficial and is not affiliated with, endorsed or sponsored by LIXIL.
